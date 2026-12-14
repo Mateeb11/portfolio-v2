@@ -3,8 +3,9 @@ import { about, focus, stack, projects, experience, education } from "../data";
 import ecommerce from "../assets/projects/E-commerce product page/desktop.png";
 import multistep from "../assets/projects/Multi-step form/desktop.png";
 import easybank from "../assets/projects/EasyBank landing page/desktop.png";
+import agentsdotsync from "../assets/projects/AgentsDotSync/desktop.png";
 
-const images = { ecommerce, multistep, easybank };
+const images = { ecommerce, multistep, easybank, agentsdotsync };
 
 function SectionHead({ tag, children }) {
   return (
@@ -122,13 +123,13 @@ export function Work() {
   return (
     <section className="sec" id="work">
       <SectionHead tag="06 / Work">
-        Selected frontend projects: the engineering foundation under the AI work.
+        Selected projects: open source AI tooling, and the frontend foundation under the AI work.
       </SectionHead>
       <div className="work">
         {projects.map((p) => (
           <article className="proj" key={p.id}>
             <div className="proj__hdr">
-              <span>{"// frontend · "}{p.id}</span>
+              <span>{`// ${p.kind ?? "frontend"} · `}{p.id}</span>
               <span className="badge">Live</span>
             </div>
             <div className="proj__media-wrap">

@@ -64,6 +64,16 @@ export const stack = [
 export const projects = [
   {
     id: "case-01",
+    kind: "open source",
+    title: "AgentsDotSync",
+    image: "agentsdotsync",
+    desc: "Open source app to see and sync what AI coding agents keep in their dot-folders: sessions, usage, skills, plans and settings. Encrypted sync between computers through your own cloud folder, plus a macOS menu bar app.",
+    tags: ["TypeScript", "React", "Node.js", "Rust (Tauri)"],
+    site: "https://agentsdotsync.com",
+    code: "https://github.com/Mateeb11/agentsdotsync",
+  },
+  {
+    id: "case-02",
     title: "E-commerce product page",
     image: "ecommerce",
     desc: "Image gallery with lightbox, quantity controls, cart state, and full mobile parity, built as a stress test of component composition and state.",
@@ -72,7 +82,7 @@ export const projects = [
     code: "https://github.com/Mateeb11/ecommerce-product-page",
   },
   {
-    id: "case-02",
+    id: "case-03",
     title: "REST Countries explorer",
     image: null,
     desc: "Search, filter and routing across 250 countries with a theme switcher and a Redux store. An exercise in routing, async data and design-system thinking.",
@@ -81,7 +91,7 @@ export const projects = [
     code: "https://github.com/Mateeb11/rest-countries-api-with-color-theme-switcher-master",
   },
   {
-    id: "case-03",
+    id: "case-04",
     title: "Multi-step onboarding form",
     image: "multistep",
     desc: "Validated step flow with summary review, plan toggling and clear error states.",
@@ -90,7 +100,7 @@ export const projects = [
     code: "https://github.com/Mateeb11/multi-step-form",
   },
   {
-    id: "case-04",
+    id: "case-05",
     title: "EasyBank landing page",
     image: "easybank",
     desc: "Marketing landing page built from a design brief: responsive grid, motion and a tight content rhythm.",
